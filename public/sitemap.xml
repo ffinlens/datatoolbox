@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-PROJECT.pages.dev/</loc><priority>1.0</priority></url>
+  <url><loc>https://YOUR-PROJECT.pages.dev/tools/sql-formatter</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR-PROJECT.pages.dev/tools/csv-cleaner</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR-PROJECT.pages.dev/tools/json-to-csv</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR-PROJECT.pages.dev/tools/bigquery-cost-estimator</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR-PROJECT.pages.dev/tools/cron-generator</loc><priority>0.8</priority></url>
+</urlset>
